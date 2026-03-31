@@ -1,0 +1,27 @@
+qdrant-client
+sentence-transformers
+requests
+python-dotenv
+
+# Google Drive API
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
+
+# ML / Embeddings dependencies
+torch
+numpy
+scikit-learn
+
+# File parsing 
+pymupdf         
+python-docx      
+
+# Logging & utilities
+tqdm            
+tenacity         # retry logic
+
+fastapi          # API layer
+uvicorn          # run API
+streamlit        # UI demo
